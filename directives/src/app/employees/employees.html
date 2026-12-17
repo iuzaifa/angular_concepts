@@ -1,0 +1,79 @@
+<div class="p-4">
+    <h2>Employee Details</h2>
+
+    @if (isActive) {
+        <p>
+            Employee is Active
+        </p>
+    }@else {
+         <p>
+            Employee is Inactive
+        </p>
+    }
+
+    <button class="bg-gray-900 py-1 px-2 rounded-md text-xs text-white" (click)="toggleStatus()" >Change Status</button>
+
+    <div>
+        <p>id | name | Department</p>
+        
+        @for (emp of employees; track $index) {
+            <p>{{emp.id}} | {{emp.name}} | {{emp.department}}</p>
+        }@empty {
+            <p>no employee found</p>
+        }
+
+    </div>
+
+
+    <div class="flex gap-3 mb-4">
+
+    <button
+        (click)="clearEmployees()"
+        class="bg-red-500 text-white px-4 py-2 rounded">
+        Clear Employees
+    </button>
+
+    <button
+        (click)="loadEmployees()"
+        class="bg-blue-500 text-white px-4 py-2 rounded">
+        Load Employees
+    </button>
+
+
+</div>
+
+<div>
+
+    <h2>Employee Role</h2>
+
+
+
+    @switch (role) {
+
+        @case ('ADMIN') {
+            <p>Welcome Admin! You have full access.</p>
+        }
+
+        @case ('MANAGER') {
+            <p>Welcome Manager! You can manage employees.</p>
+        }
+
+        @case ('DEVELOPER') {
+            <p>Welcome Developer! You can access development tools.</p>
+        }
+
+        @case ('HR') {
+            <p>Welcome HR! You can manage employee records.</p>
+        }
+
+        @default {
+            <p>Welcome Guest! Limited access.</p>
+        }
+
+    }
+
+    <button (click)="changeRole()" class="bg-blue-500 text-white px-4 py-2 rounded">change role</button>
+
+</div>
+
+</div>
