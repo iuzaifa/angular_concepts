@@ -3,4 +3,21 @@
 
     <button (click)="showMessage()" class="py-3 px-6 bg-gray-800 text-zinc-300 rounded-lg mt-2">Click to show message</button>
     <h2>{{message}}</h2>
+
+
+
+    <div class="max-w-4xl mx-auto">
+        <h1>Totla is {{r}}</h1>
+        <input type="number" [(ngModel)]="a" class=" w-full max-w-sm px-4 py-3 border border-gray-300 rounded-lg
+         outline-none transition-all duration-200
+         focus:border-blue-500 focus:ring-2 focus:ring-blue-100
+         placeholder:text-gray-400">
+        <input type="number" [(ngModel)]="b" class="w-full max-w-sm px-4 py-3 border border-gray-300 rounded-lg
+         outline-none transition-all duration-200
+         focus:border-blue-500 focus:ring-2 focus:ring-blue-100
+         placeholder:text-gray-400">
+
+         <button class="py-3 px-6 rounded-lg" (click)="submation()">Add</button>
+
+    </div>
 </div>
