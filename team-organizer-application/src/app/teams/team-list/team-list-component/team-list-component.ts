@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { TeamService } from '../../../core/services/team';
 
 @Component({
   imports: [],
@@ -6,4 +7,9 @@ import { Component } from '@angular/core';
   styleUrl: './team-list-component.css',
   templateUrl: './team-list-component.html',
 })
-export class TeamListComponent {}
+export class TeamListComponent {
+
+  private teamService = inject(TeamService);
+
+  teams = this.teamService.teams;
+}
