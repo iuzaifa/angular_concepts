@@ -1,0 +1,22 @@
+
+<div class="bg-red-100 p-5 w-full">
+    <h2 class="text-lg"><strong>Name :</strong>{{name()}} </h2>
+    <h2 class="text-lg"><strong>Role :</strong> {{role()}}</h2>
+
+    <button (click)="deleteuser()">Delete User</button>
+
+
+    
+    @for (item of employee; track item.id) {
+        <div class="bg-amber-50 py-2 my-2 px-4 flex w-full gap-16">
+            <div>
+                <h1><strong class="px-2">Name: </strong>{{item.name}}</h1>
+                <p><strong class="px-2">Role: </strong>{{item.role}}</p>
+                <p><strong class="px-2">Salary: </strong>{{item.salary}}</p>
+            </div>
+            <button (click)="deleteEmployeeById(item.id)">delete</button>
+        </div>
+
+
+    }
+</div>
