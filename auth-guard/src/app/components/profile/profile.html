@@ -1,0 +1,51 @@
+
+<div class="max-w-5xl mx-auto my-10 p-6 bg-white rounded-xl shadow-md">
+
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">User Registration</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+        <input type="text" placeholder="Full Name"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+        <input type="email" placeholder="Email Address"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+        <input type="tel" placeholder="Phone Number"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+        <input type="date"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+        <select class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <input type="file"
+            class="w-full p-3 border rounded-lg">
+
+        <input type="password" placeholder="Password"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+        <input type="password" placeholder="Confirm Password"
+            class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+
+    </div>
+
+    <textarea rows="3" placeholder="Enter Address"
+        class="w-full p-3 border rounded-lg mt-5 focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+
+    <div class="flex justify-end gap-3 mt-5">
+        <button type="reset" class="px-5 py-2 bg-gray-200 rounded-lg hover:bg-gray-300">
+            Reset
+        </button>
+
+        <button type="button" class="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">
+            Submit
+        </button>
+    </div>
+    <a routerLink="/dashboard" class="float-end pt-10 text-indigo-700 border-b border-indigo-700">Go to Dashboard</a>
+</div>
