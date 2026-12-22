@@ -1,0 +1,18 @@
+
+
+<div class="max-w-7xl mx-auto mt-5">
+
+    @for (item of items(); let i = $index; track items) {
+        <p><strong>{{i+1}} {{item}}</strong></p>
+    }@empty {
+        <p class="text-red-700 bg-red-100 text-center py-2">no content found</p>
+    }
+
+    <div class="flex gap-5 mt-5">
+        <button (click)="add()" class="bg-green-700 text-white px-4 py-2 rounded-md cursor-pointer">Add</button>
+        <button (click)="clear()" class="bg-red-700 text-white px-4 py-2 rounded-md cursor-pointer">Clear</button>
+        <button (click)="reset()" class="bg-indigo-700 text-white px-4 py-2 rounded-md cursor-pointer">Reset</button>
+    </div>
+   
+    
+</div>
