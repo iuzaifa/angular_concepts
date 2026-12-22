@@ -1,0 +1,31 @@
+<div class="w-full bg-gray-300 fixed top-0 left-0 z-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <nav class="flex items-center justify-between h-16">
+      <a routerLink="/" class="text-xl font-bold text-gray-900"> MyApp </a>
+      <div class="flex items-center space-x-4">
+        <a
+          routerLink="/home"
+          routerLinkActive="font-bold text-indigo-600"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="text-gray-600 hover:text-indigo-600"
+        >
+          Home
+        </a>
+        <a
+          routerLink="/about"
+          routerLinkActive="font-bold text-indigo-600"
+          class="text-gray-600 hover:text-indigo-600"
+        >
+          About
+        </a>
+        <a
+          routerLink="/contact"
+          routerLinkActive="font-bold text-indigo-600"
+          class="text-gray-600 hover:text-indigo-600"
+        >
+          Contact
+        </a>
+      </div>
+    </nav>
+  </div>
+</div>
